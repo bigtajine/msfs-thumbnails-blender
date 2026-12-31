@@ -76,7 +76,7 @@ def make(context, folder, nose, selected, progress=lambda i: None):
         r.use_compositing = r.use_sequencer = False
         r.image_settings.file_format, r.image_settings.color_mode, r.image_settings.color_depth = "OPEN_EXR", "RGBA", "32"
         c.samples, c.use_denoising, c.max_bounces, c.sample_clamp_indirect = 64, True, 6, 4
-        c.diffuse_bounces = 0  # the sim has no light bouncing off the wings
+        c.diffuse_bounces = c.glossy_bounces = 0  # in the sim parts do not light or mirror each other
         prefs = context.preferences.addons.get("cycles")
         if prefs and prefs.preferences.compute_device_type != "NONE":
             c.device = "GPU"

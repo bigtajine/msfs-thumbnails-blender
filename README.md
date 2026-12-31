@@ -4,7 +4,7 @@ Makes the five MSFS 2024 livery thumbnails without opening the sim.
 
 ![Q400](example.png)
 
-Get `msfs_thumbnails-1.0.0.zip` from [releases](https://github.com/bigtajine/msfs-thumbnails-blender/releases) and drop it into Blender (4.2 or newer).
+Get `msfs_thumbnails-1.0.1.zip` from [releases](https://github.com/bigtajine/msfs-thumbnails-blender/releases) and drop it into Blender (4.2 or newer).
 
 Open your aircraft, press N, open the MSFS tab. Pick your livery's `thumbnail` folder, set where the nose points, press Make thumbnails.
 

@@ -1,6 +1,6 @@
 schema_version = "1.0.0"
 id = "msfs_thumbnails"
-version = "1.0.0"
+version = "1.0.1"
 name = "MSFS Thumbnails"
 tagline = "Makes the five MSFS 2024 livery thumbnails"
 maintainer = "bigtajine"
