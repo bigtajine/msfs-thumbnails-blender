@@ -1,0 +1,14 @@
+schema_version = "1.0.0"
+id = "msfs_thumbnails"
+version = "1.0.0"
+name = "MSFS Thumbnails"
+tagline = "Makes the five MSFS 2024 livery thumbnails"
+maintainer = "bigtajine"
+type = "add-on"
+website = "https://github.com/bigtajine/msfs-thumbnails-blender"
+tags = ["Render"]
+blender_version_min = "4.2.0"
+license = ["SPDX:GPL-3.0-or-later"]
+
+[permissions]
+files = "Writes the thumbnails to the folder you pick"
